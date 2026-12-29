@@ -1,8 +1,12 @@
 {
-  "description": "Batreeqi the penguin races across snow, forest and desert to bring the sunbloom home before the last lamp goes out.",
+  "name": "Batreeqi: The Winter Light",
+  "short_name": "Batreeqi",
+  "description": "Batreeqi the penguin rides over snow, a green mountain, the sky, a forest, a desert and the sea. Free to play in your browser.",
   "display": "standalone",
   "background_color": "#0b1029",
   "theme_color": "#0b1029",
+  "start_url": "/batreeqi/",
+  "scope": "/batreeqi/",
   "icons": [
     {
       "src": "icon-192.png",
@@ -16,9 +20,5 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ],
-  "name": "Batreeqi: The Winter Light",
-  "short_name": "Batreeqi",
-  "start_url": "/batreeqi/",
-  "scope": "/batreeqi/"
+  ]
 }
